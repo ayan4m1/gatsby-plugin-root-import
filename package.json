@@ -28,15 +28,17 @@
     "prepublishOnly": "npm run build"
   },
   "devDependencies": {
-    "@babel/cli": "^7.28.6",
-    "@babel/core": "^7.29.0",
-    "babel-preset-gatsby-package": "^3.16.0",
+    "@babel/cli": "7.29.20",
+    "@babel/core": "7.29.21",
+    "babel-preset-gatsby-package": "^3.16.1",
     "husky": "^9.1.7",
-    "lint-staged": "^16.4.0",
+    "lint-staged": "^17.7.1",
     "onchange": "^7.1.0",
-    "prettier": "^3.8.3"
+    "prettier": "^3.10.3",
+    "semantic-release": "^26.0.3"
   },
   "peerDependencies": {
     "gatsby": "^2 || ^3 || ^4 || ^5"
-  }
+  },
+  "packageManager": "yarn@4.19.0"
 }
